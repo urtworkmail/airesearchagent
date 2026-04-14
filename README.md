@@ -1,8 +1,4 @@
-Here is a cleaned-up, accurate README that matches what you actually built now — FastAPI backend, React frontend, and Groq (free) instead of paid OpenAI.
 
-Copy this into your `README.md`:
-
-```markdown
 # 🤖 AI Research Agent
 
 An autonomous research agent that plans questions, searches for answers, analyzes findings, and synthesizes a full markdown report — with live progress streaming to the UI.
