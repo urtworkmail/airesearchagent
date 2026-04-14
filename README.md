@@ -237,6 +237,3 @@ MIT — free for personal and commercial use.
 - [ ] Save research history to SQLite
 - [ ] Add provider fallback (Groq → Cerebras → OpenRouter)
 - [ ] Docker compose for one-command start
-```
-
-This version reflects your actual code: Groq base_url, dotenv loading first, the two model constants, and the SSE streaming you implemented. It also explains the 401/429 errors you hit, so the next person cloning the repo won't repeat them.
