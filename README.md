@@ -34,14 +34,24 @@ Built to run locally for free using Groq's OpenAI-compatible API.
 ## Architecture
 
 ```
-[React UI] --POST /research/stream-->
-     ↑ |
-     | SSE stream ↓
-     └─────── JSON events ──────────
-                                          |
-                                          ↓
-                                   [Groq API]
-```[FastAPI][ResearchAgent]
+[React UI]
+     |
+     | POST /research/stream
+     ↓
+[FastAPI + ResearchAgent]
+     |
+     | chat.completions.create
+     ↓
+[Groq API]
+     |
+     | JSON responses
+     ↓
+[FastAPI]
+     |
+     | SSE stream
+     ↓
+[React UI] ← live updates
+```
 
 ## Quick Start
 
